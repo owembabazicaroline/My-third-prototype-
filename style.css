@@ -1,0 +1,58 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aquamarine;
+    margin: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 700px;
+    
+
+    header{
+        background-color:greenyellow;
+        color: white;
+        padding: 10px;
+        text-align: center;
+        list-style: none;
+        padding: 0;
+        
+        font-weight: bold;
+
+
+
+    }
+}
+logo{
+    font-size: 1.5;/*smaller font for smaller screens*/
+    font-weight: bold;
+    color: aqua;
+    width: 50px;
+    border-radius: 25px;
+    font-size: 1.2;/*was 1.5*/
+}
+img{
+    width: 100px;
+    border-radius: 50px;
+    width: 100%;/*was 100px*/
+    height: auto;
+}
+.contact- form -container{
+    margin: 40px;
+    padding: 30px;
+    background-color: antiquewhite;
+    border: 1px solid;
+    border-radius: 8px;/*rounded corners*/
+    max-width: 700px;
+    box-shadow: 8px;
+    display: block;
+    width: 70%;/*take up more screen width on smaller screens*/
+    padding: 10px;/*smaller padding*/
+}
+.contact- form -container h3{
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    line-height: 10px;
+    display: block;
+    width: 70%;
+}
